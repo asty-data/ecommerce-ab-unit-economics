@@ -1,0 +1,124 @@
+{
+  "period": "2016-09-04 00:00:00 — 2018-10-17 00:00:00",
+  "funnel": {
+    "created": 99441,
+    "approved": 99281,
+    "shipped": 97658,
+    "delivered": 96476,
+    "delivered_pct": 97.0,
+    "unique_buyers": 93358,
+    "repeat_buyers": 2801,
+    "repeat_rate_pct": 3.0
+  },
+  "unit_economics": {
+    "delivered_orders": 96478,
+    "aov_gmv": 137.04,
+    "avg_freight": 22.83,
+    "freight_share_pct": 14.3,
+    "ltv_gmv": 141.62,
+    "max_cac_20pct": 28.32,
+    "top_states": [
+      {
+        "state": "SP",
+        "orders": 40501,
+        "buyers": 39156,
+        "aov_gmv": 125.12,
+        "avg_freight": 17.38,
+        "freight_share_pct": 12.2,
+        "ltv_gmv": 129.42,
+        "max_cac_20pct": 25.88
+      },
+      {
+        "state": "RJ",
+        "orders": 12350,
+        "buyers": 11917,
+        "aov_gmv": 142.48,
+        "avg_freight": 23.97,
+        "freight_share_pct": 14.4,
+        "ltv_gmv": 147.66,
+        "max_cac_20pct": 29.53
+      },
+      {
+        "state": "MG",
+        "orders": 11354,
+        "buyers": 11001,
+        "aov_gmv": 136.73,
+        "avg_freight": 23.5,
+        "freight_share_pct": 14.7,
+        "ltv_gmv": 141.12,
+        "max_cac_20pct": 28.22
+      },
+      {
+        "state": "RS",
+        "orders": 5345,
+        "buyers": 5168,
+        "aov_gmv": 136.37,
+        "avg_freight": 24.85,
+        "freight_share_pct": 15.4,
+        "ltv_gmv": 141.04,
+        "max_cac_20pct": 28.21
+      },
+      {
+        "state": "PR",
+        "orders": 4923,
+        "buyers": 4769,
+        "aov_gmv": 135.3,
+        "avg_freight": 23.52,
+        "freight_share_pct": 14.8,
+        "ltv_gmv": 139.67,
+        "max_cac_20pct": 27.93
+      },
+      {
+        "state": "SC",
+        "orders": 3546,
+        "buyers": 3449,
+        "aov_gmv": 142.98,
+        "avg_freight": 24.85,
+        "freight_share_pct": 14.8,
+        "ltv_gmv": 147.0,
+        "max_cac_20pct": 29.4
+      },
+      {
+        "state": "BA",
+        "orders": 3256,
+        "buyers": 3158,
+        "aov_gmv": 151.59,
+        "avg_freight": 29.96,
+        "freight_share_pct": 16.5,
+        "ltv_gmv": 156.3,
+        "max_cac_20pct": 31.26
+      },
+      {
+        "state": "DF",
+        "orders": 2080,
+        "buyers": 2019,
+        "aov_gmv": 142.55,
+        "avg_freight": 24.01,
+        "freight_share_pct": 14.4,
+        "ltv_gmv": 146.85,
+        "max_cac_20pct": 29.37
+      }
+    ]
+  },
+  "ab_test": {
+    "n_total": 20000,
+    "n_ctrl": 9937,
+    "n_test": 10063,
+    "srm_p": 0.373,
+    "ctrl_mean": 129.71,
+    "test_mean": 136.28,
+    "diff_raw": 6.56,
+    "lift_pct": 5.06,
+    "t_p": 0.00363,
+    "mw_p": 9.33e-05,
+    "boot_ci": [
+      2.15,
+      10.87
+    ],
+    "cuped_diff": 7.61,
+    "cuped_p": 1.47e-06,
+    "cuped_var_reduction_pct": 51.4,
+    "se_raw": 2.26,
+    "se_cuped": 1.58
+  }
+}
